@@ -1,3 +1,8 @@
+
+
+/* Links in artikelen goudkleurig (beter zichtbaar) */
+.artikel-inhoud a { color: var(--gold); text-decoration: underline; }
+.artikel-inhoud a:hover { color: var(--gold); opacity: .8; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     :root { --navy: #0d1b2a; --gold: #c9a84c; --gray: #888; }
     body { background: var(--navy); color: white; font-family: 'Georgia', serif; }
